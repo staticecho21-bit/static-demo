@@ -1,4 +1,4 @@
 # static-demo
 This is my first git repository.
 <br>
-Auther- Bharat pokhrel
+Author- Bharat pokhrel
